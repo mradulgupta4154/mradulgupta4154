@@ -60,20 +60,16 @@
 ![](https://streak-stats.demolab.com/?user=MRADULGUPTA4154&theme=cobalt&hide_border=false)<br/><br>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=MRADULGUPTA4154&theme=cobalt&hide_border=false&include_all_commits=false&count_private=false&layout=compact)<br>
 
-### 🔝 Top Contributed Repo
 ### 📊 GitHub Activity
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=mradulgupta4154&theme=react-dark&hide_border=true" alt="Activity Graph"/>
 </p>
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/F7A41D/mradulgupta4154" alt="GitHub Contribution Heatmap"/>
-</p>
-
 ![](https://github-contributor-stats.vercel.app/api?username=mradulgupta4154&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mradulgupta4154/mradulgupta4154/refs/heads/main/rocket-perblock-heatmap.svg" alt="GitHub Contribution Heatmap" />
+</p>
 
 ---
 
