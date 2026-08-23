@@ -56,19 +56,9 @@
 
 # 📊 GitHub Stats:
 
-
-![](https://github-readme-stats.shion.dev/api?username=mradulgupta4154&theme=prussian&hide_border=false&include_all_commits=false&count_private=false)
-
-<br/>
-
-
-![](https://streak-stats.demolab.com/?user=mradulgupta4154&theme=prussian&hide_border=false)
-
-<br/>
-
-
-![](https://github-readme-stats.vercel.app/api?username=mradulgupta4154&theme=prussian&hide_border=false&include_all_commits=false&count_private=false)
-
+![](https://github-readme-stats.shion.dev/api?username=MRADULGUPTA4154&theme=cobalt&hide_border=false&include_all_commits=false&count_private=false)<br/><br>
+![](https://streak-stats.demolab.com/?user=MRADULGUPTA4154&theme=cobalt&hide_border=false)<br/><br>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=MRADULGUPTA4154&theme=cobalt&hide_border=false&include_all_commits=false&count_private=false&layout=compact)<br>
 
 ### 🔝 Top Contributed Repo
 
