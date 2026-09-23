@@ -63,7 +63,7 @@
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mradulgupta4154&theme=react-dark&hide_border=true" alt="Activity Graph"/>
+<img src="https://fabianocouto-activity-graph.vercel.app/graph/?username=mradulgupta4154&theme=react-dark&hide_border=true" alt="Activity Graph"/>
 </p>
 
 ![](https://github-contributor-stats.vercel.app/api?username=mradulgupta4154&limit=5&theme=dark&combine_all_yearly_contributions=true)
