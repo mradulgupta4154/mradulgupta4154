@@ -21,7 +21,8 @@
   <a href="https://www.hackerrank.com/MRADUL_GUPTA2"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
   <a href="https://www.codechef.com/users/mradul_gupta1"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
 </p>
-# 💻 Tech Stack:
+<h2> 💻 Tech Stack: </h2>
+<p>
 <strong>Languages:</strong><br>
 <p>
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
@@ -43,7 +44,7 @@
 
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 
-
+</p>
 
 # 📊 GitHub Stats:
 
