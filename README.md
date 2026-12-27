@@ -37,6 +37,7 @@
 <p>
   <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
    <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/matplotlib-%2311557C.svg?style=for-the-badge" alt="Matplotlib" />
 </p>
 <p>
 </p>
